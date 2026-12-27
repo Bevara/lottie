@@ -1,0 +1,62 @@
+{
+    "name": "lottie",
+    "Format": [
+        "Lottie"
+    ],
+    "version": "1.0.0",
+    "description": "Lottie animation decoder",
+    "filters": [
+        "lottiedec"
+    ],
+    "help": "This filter draws Lottie animations with ThorVG, in the three forms of the format: JSON (.json), dotLottie (.lottie) and Telegram stickers (.tgs). The pictures come one by one, on white, at the rate of the animation.",
+    "support": [
+        "video"
+    ],
+    "sources": "https://github.com/Bevara/lottie",
+    "projects": [
+        "gpac",
+        "thorvg"
+    ],
+    "filter_source": {
+        "lottiedec": "dec_lottie.c"
+    },
+    "extension": {
+        "json": "video",
+        "lottie": "video",
+        "tgs": "video"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.19"
+    ],
+    "runtime": {
+        "lottiedec": {
+            "outputs": [
+                {
+                    "property": "GF_PROP_PID_PIXFMT",
+                    "format": [
+                        "GF_PIXEL_RGB"
+                    ]
+                }
+            ]
+        }
+    },
+    "patents": {
+        "status": "royalty-free",
+        "note": "Lottie (Airbnb, 2015; Lottie Animation Community, 2024), dotLottie (LottieFiles)",
+        "checked": "2026-12-27"
+    }
+}
